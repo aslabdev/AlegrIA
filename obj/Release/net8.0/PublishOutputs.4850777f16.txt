@@ -1,0 +1,2 @@
+C:\Users\Angie Sierra\source\repos\AlegrIA_Blazor\AlegrIA_Blazor.Client\publish\emcc-props.json
+C:\Users\Angie Sierra\source\repos\AlegrIA_Blazor\AlegrIA_Blazor.Client\publish\web.config
